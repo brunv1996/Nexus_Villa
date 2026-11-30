@@ -388,6 +388,7 @@ h1, h2, h3, .logo {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    resize: none;
 }
 
 .campo-duplo {
@@ -952,4 +953,10 @@ html {
     scroll-behavior: smooth;
     /* Compensa a altura do cabeçalho fixo para a secção não ficar tapada pelo menu */
     scroll-padding-top: 90px; 
+}
+
+
+/*outrascoisas*/
+textarea {
+    resize: none !important;
 }
