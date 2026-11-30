@@ -1,7 +1,6 @@
 html {
     scroll-behavior: smooth;
 }
-/* 1. AS CORES DO MANUAL DE NORMAS */
 :root {
     --ciano-neon: #00F0FF;
     --roxo-neon: #BF00FF;
@@ -17,14 +16,14 @@ html {
     box-sizing: border-box;
 }
 
-/* 3. BASE DA PÁGINA (Fundo e Letra) */
+
 body {
     background-color: var(--preto-grafite);
     color: var(--slate-silver);
     font-family: 'Inter', sans-serif;
 }
 
-/* 4. TÍTULOS (Rajdhani) */
+
 h1, h2, h3, .logo {
     font-family: 'Rajdhani', sans-serif;
     color: var(--branco-puro);
@@ -42,7 +41,7 @@ h1, h2, h3, .logo {
     overflow: hidden; /* Esconde tudo o que sair fora das margens */
 }
 
-/* As configurações das imagens de fundo */
+
 .slide {
     position: absolute;
     top: 0;
@@ -56,7 +55,7 @@ h1, h2, h3, .logo {
     z-index: 1; /* Ficam na camada de trás */
 }
 
-/* Ligar cada slide às novas imagens comprimidas WebP */
+
 .bg-1 {
     background-image: url('Imagens/fundo-hero.jpg');
     animation-delay: 0s;
