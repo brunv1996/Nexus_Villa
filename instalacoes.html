@@ -13,24 +13,26 @@
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/svg+xml" href="logo-nexus.svg">
+    <link rel="icon" type="image/svg+xml" href="Imagens/logo-nexus.svg">
 </head>
 <body>
     <header class="header-principal">
         <div class="container nav-container">
             <a href="index.html" class="logo-link">
-                <img src="logo-nexus.svg" alt="NEXUS VILLA Logo" class="nav-logo">
+                <img src="Imagens/logo-nexus.svg" alt="NEXUS VILLA Logo" class="nav-logo">
                 <span class="logo-texto">NEXUS<span>VILLA</span></span>
             </a>
             <nav class="nav-menu">
                 <a href="index.html">Início</a>
-                <a href="instalacoes.html" class="active">Instalações</a>
-                <a href="index.html#pacotes">Pacotes</a>
-                <a href="index.html#reservas" class="btn-nav">Reservar</a>
+                <a href="instalacoes.html">Instalações</a>
+                <a href="#pacotes">Pacotes</a>
+                <a href="#reservas" class="btn-nav">Reservar</a>
+                <div class="lang-switch">
+                    <span class="active">PT</span> | <span>EN</span>
+                </div>
             </nav>
         </div>
     </header>
-</body>
 
     <!-- Cabeçalho da Página -->
     <section class="pagina-header">
@@ -40,111 +42,110 @@
         </div>
     </section>
 
- <!-- Filtros da Galeria -->
-<section class="seccao-galeria">
-    <div class="container">
-        <div class="filtros-galeria">
-            <button class="btn-filtro active" data-filter="todos">Todas</button>
-            <button class="btn-filtro" data-filter="training">Training Room</button>
-            <button class="btn-filtro" data-filter="quartos">Alojamento</button>
-            <button class="btn-filtro" data-filter="lazer">Lazer & Exterior</button>
-            <button class="btn-filtro" data-filter="vod">Estúdio VOD</button>
-            <button class="btn-filtro" data-filter="cozinha">Chef & Nutrição</button>
+    <!-- Filtros da Galeria -->
+    <section class="seccao-galeria">
+        <div class="container">
+            <div class="filtros-galeria">
+                <button class="btn-filtro active" data-filter="todos">Todas</button>
+                <button class="btn-filtro" data-filter="training">Training Room</button>
+                <button class="btn-filtro" data-filter="quartos">Alojamento</button>
+                <button class="btn-filtro" data-filter="lazer">Lazer & Exterior</button>
+                <button class="btn-filtro" data-filter="vod">Estúdio VOD</button>
+                <button class="btn-filtro" data-filter="cozinha">Chef & Nutrição</button>
+            </div>
+
+            <!-- Grelha de Fotografias -->
+            <div class="grelha-galeria">
+                
+                <!-- Training Room -->
+                <div class="item-galeria" data-category="training">
+                    <img src="Imagens/station1.webp" alt="Training Room Principal" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Training Room Pro</h3>
+                        <p>10x Estaçoes de alto rendimento com monitores de alta taxa de atualizaçao</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <div class="item-galeria" data-category="training">
+                    <img src="Imagens/station2.webp" alt="Estação Individual de Atleta" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Estações Individuais</h3>
+                        <p>Cadeiras Herman Miller e iluminaçao LED Ciano integrada</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Alojamento -->
+                <div class="item-galeria" data-category="quartos">
+                    <img src="Imagens/quarto1.webp" alt="Suíte Principal de Atletas" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Suíte Executive</h3>
+                        <p>Cama King-Size, iluminaçao flutuante e zona de trabalho privada</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <div class="item-galeria" data-category="quartos">
+                    <img src="Imagens/quarto2.webp" alt="Quarto Individual de Atleta" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Quarto Individual</h3>
+                        <p>Isolamento acústico, climatizaçao e vista direta para o jardim</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Lazer & Exterior -->
+                <div class="item-galeria" data-category="lazer">
+                    <img src="Imagens/exterior1.webp" alt="Piscina e Fachada Principal" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Piscina & Solário</h3>
+                        <p>Zona exterior de descompressão mental e recuperar de energia</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <div class="item-galeria" data-category="lazer">
+                    <img src="Imagens/exterior2.webp" alt="Área de Lazer e BBQ" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Lounge & BBQ</h3>
+                        <p>Mesa de Ping-Pong exterior, zona de barbecue e espaço social</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Estúdio & VOD -->
+                <div class="item-galeria" data-category="vod">
+                    <img src="Imagens/vod1.webp" alt="Sala de Análise Tática e VOD Review" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Sala de Análise VOD</h3>
+                        <p>Ecrãs gigantes interativos e painéis acústicos para reuniões táticas</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <!-- Chef & Nutrição -->
+                <div class="item-galeria" data-category="cozinha">
+                    <img src="Imagens/cozinha1.webp" alt="Cozinha de Alto Rendimento" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Cozinha Pro</h3>
+                        <p>Ilha em grafite com LED Ciano e plano de nutrição para atletas</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+                <div class="item-galeria" data-category="cozinha">
+                    <img src="Imagens/cozinha2.webp" alt="Chef Residente em Ação" loading="lazy">
+                    <div class="overlay-galeria">
+                        <h3>Chef Residente</h3>
+                        <p>Preparação diária de refeições equilibradas e personalizadas</p>
+                        <i class="ph ph-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+
+            </div>
         </div>
-
-        <!-- Grelha de Fotografias -->
-        <div class="grelha-galeria">
-            
-            <!-- Training Room -->
-            <div class="item-galeria" data-category="training">
-                <img src="station1.webp" alt="Training Room Principal" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Training Room Pro</h3>
-                    <p>10x Estaçoes de alto rendimento com monitores de alta taxa de atualizaçao</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <div class="item-galeria" data-category="training">
-                <img src="station2.webp" alt="Estação Individual de Atleta" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Estações Individuais</h3>
-                    <p>Cadeiras Herman Miller e iluminaçao LED Ciano integrada</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <!-- Alojamento -->
-            <div class="item-galeria" data-category="quartos">
-                <img src="quarto1.webp" alt="Suíte Principal de Atletas" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Suíte Executive</h3>
-                    <p>Cama King-Size, iluminaçao flutuante e zona de trabalho privada</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <div class="item-galeria" data-category="quartos">
-                <img src="quarto2.webp" alt="Quarto Individual de Atleta" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Quarto Individual</h3>
-                    <p>Isolamento acústico, climatizaçao e vista direta para o jardim</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <!-- Lazer & Exterior -->
-            <div class="item-galeria" data-category="lazer">
-                <img src="exterior1.webp" alt="Piscina e Fachada Principal" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Piscina & Solário</h3>
-                    <p>Zona exterior de descompressão mental e recuperar de energia</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <div class="item-galeria" data-category="lazer">
-                <img src="exterior2.webp" alt="Área de Lazer e BBQ" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Lounge & BBQ</h3>
-                    <p>Mesa de Ping-Pong exterior, zona de barbecue e espaço social</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <!-- Estúdio & VOD -->
-            <div class="item-galeria" data-category="vod">
-                <img src="vod1.webp" alt="Sala de Análise Tática e VOD Review" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Sala de Análise VOD</h3>
-                    <p>Ecrãs gigantes interativos e painéis acústicos para reuniões táticas</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-
-            <!-- Chef & Nutrição -->
-            <div class="item-galeria" data-category="cozinha">
-                <img src="cozinha1.webp" alt="Cozinha de Alto Rendimento" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Cozinha Pro</h3>
-                    <p>Ilha em grafite com LED Ciano e plano de nutrição para atletas</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-            <div class="item-galeria" data-category="cozinha">
-                <img src="cozinha2.webp" alt="Chef Residente em Ação" loading="lazy">
-                <div class="overlay-galeria">
-                    <h3>Chef Residente</h3>
-                    <p>Preparação diária de refeições equilibradas e personalizadas</p>
-                    <i class="ph ph-magnifying-glass-plus"></i>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
+    </section>
 
     <!-- Modal Lightbox (Visualização de Imagem em Ecrã Inteiro) -->
     <div id="lightbox-modal" class="modal-lightbox">

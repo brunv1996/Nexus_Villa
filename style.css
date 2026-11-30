@@ -57,9 +57,20 @@ h1, h2, h3, .logo {
 }
 
 /* Ligar cada slide às novas imagens comprimidas WebP */
-.bg-1 { background-image: url('foto1.webp'); animation-delay: 0s; }
-.bg-2 { background-image: url('foto2.webp'); animation-delay: 5s; }
-.bg-3 { background-image: url('foto3.webp'); animation-delay: 10s; }
+.bg-1 {
+    background-image: url('Imagens/fundo-hero.jpg');
+    animation-delay: 0s;
+}
+
+.bg-2 {
+    background-image: url('Imagens/Exterior1.webp');
+    animation-delay: 5s;
+}
+
+.bg-3 {
+    background-image: url('Imagens/Quarto1.webp');
+    animation-delay: 10s;
+}
 
 /* A regra matemática da animação de transparência */
 @keyframes fadeCarrossel {
@@ -812,6 +823,8 @@ html, body {
     align-items: center;
     gap: 12px;
     text-decoration: none;
+    border: none;
+    outline: none;
 }
 
 .nav-logo {
